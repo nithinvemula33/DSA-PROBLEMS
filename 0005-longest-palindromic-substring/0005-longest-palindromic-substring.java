@@ -1,33 +1,30 @@
 class Solution {
-    static boolean check(String s)
+    static int check(String s,int i,int j)
     {
-        int n=s.length();
-        int i=0;
-        int j=n-1;
-        while(i<j)
+        
+        while(i>=0&&j<s.length())
         {
-            if(s.charAt(i)!=s.charAt(j))
-            {
-                return false;
-            }
-            i++;j--;
+            if(s.charAt(i)!=s.charAt(j))break;
+            
+            i--;j++;
+            
         }
-        return true;
+        return j-i-1;
     }
     public String longestPalindrome(String s) {
-        int n=s.length();
-        String x="";
-        for(int i=0;i<n;i++)
+        int st=0;
+        int max=0;
+        for(int i=0;i<s.length();i++)
         {
-            for(int j=i+1;j<=n;j++)
+            int even=check(s,i,i+1);
+            int odd=check(s,i,i);
+            int cur_max=Math.max(even,odd);
+            if(cur_max>max)
             {
-                String y=s.substring(i,j);
-                if(check(y)&&y.length()>x.length())
-                {
-                    x=y;
-                }
+                max=cur_max;
+                st=i-(cur_max-1)/2;
             }
         }
-        return x;
+        return s.substring(st,st+max);
     }
 }
