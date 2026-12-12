@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1572-matrix-diagonal-sum](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/1572-matrix-diagonal-sum) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -173,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0682-baseball-game) |
 | [0832-flipping-an-image](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0832-flipping-an-image) |
 | [0946-validate-stack-sequences](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0946-validate-stack-sequences) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -199,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0007-reverse-integer) |
 | [0012-integer-to-roman](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0012-integer-to-roman) |
 | [0066-plus-one](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0066-plus-one) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Recursion
 |  |
@@ -206,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0002-add-two-numbers) |
 | [0206-reverse-linked-list](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0234-palindrome-linked-list) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Greedy
 |  |
 | ------- |
@@ -423,6 +427,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0918-maximum-sum-circular-subarray](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0918-maximum-sum-circular-subarray) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Monotonic Queue
 |  |
 | ------- |
