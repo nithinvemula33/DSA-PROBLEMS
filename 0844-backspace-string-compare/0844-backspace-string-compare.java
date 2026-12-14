@@ -20,14 +20,8 @@ class Solution {
         }
         // System.out.println(a+"   "+b);
         if(a.length()!=b.length())return false;
-        else
-        {
-            for(int i=0;i<a.length();i++)
-            {
-                if(a.charAt(i)!=b.charAt(i))return false;
-            }
-        }
         
-        return true;
+        
+        return a.equals(b);
     }
 }
