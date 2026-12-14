@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0557-reverse-words-in-a-string-iii](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0647-palindromic-substrings](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0680-valid-palindrome-ii) |
+| [0844-backspace-string-compare](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0844-backspace-string-compare) |
 | [0917-reverse-only-letters](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0917-reverse-only-letters) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/1021-remove-outermost-parentheses) |
@@ -128,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0647-palindromic-substrings](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0680-valid-palindrome-ii) |
 | [0832-flipping-an-image](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0832-flipping-an-image) |
+| [0844-backspace-string-compare](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0844-backspace-string-compare) |
 | [0905-sort-array-by-parity](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0905-sort-array-by-parity) |
 | [0917-reverse-only-letters](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0917-reverse-only-letters) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -166,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0739-daily-temperatures) |
+| [0844-backspace-string-compare](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0844-backspace-string-compare) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0946-validate-stack-sequences](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0946-validate-stack-sequences) |
 | [1021-remove-outermost-parentheses](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/1021-remove-outermost-parentheses) |
@@ -177,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0054-spiral-matrix) |
 | [0682-baseball-game](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0682-baseball-game) |
 | [0832-flipping-an-image](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0832-flipping-an-image) |
+| [0844-backspace-string-compare](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0844-backspace-string-compare) |
 | [0946-validate-stack-sequences](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0946-validate-stack-sequences) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/2161-partition-array-according-to-given-pivot) |
