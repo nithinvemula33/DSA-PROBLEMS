@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0647-palindromic-substrings](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0680-valid-palindrome-ii) |
 | [0844-backspace-string-compare](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0844-backspace-string-compare) |
+| [0899-orderly-queue](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0899-orderly-queue) |
 | [0917-reverse-only-letters](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0917-reverse-only-letters) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/1021-remove-outermost-parentheses) |
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0242-valid-anagram) |
+| [0899-orderly-queue](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0899-orderly-queue) |
 | [0905-sort-array-by-parity](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0905-sort-array-by-parity) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Quicksort
@@ -210,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0007-reverse-integer) |
 | [0012-integer-to-roman](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0012-integer-to-roman) |
 | [0066-plus-one](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0066-plus-one) |
+| [0899-orderly-queue](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0899-orderly-queue) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Recursion
@@ -446,4 +449,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1004-max-consecutive-ones-iii](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/1004-max-consecutive-ones-iii) |
+## Lexicographically Minimal String Rotation
+|  |
+| ------- |
+| [0899-orderly-queue](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0899-orderly-queue) |
 <!---LeetCode Topics End-->
