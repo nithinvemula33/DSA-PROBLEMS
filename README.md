@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0567-permutation-in-string](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0567-permutation-in-string) |
 | [0643-maximum-average-subarray-i](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0643-maximum-average-subarray-i) |
 | [1004-max-consecutive-ones-iii](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/1004-max-consecutive-ones-iii) |
 ## Hash Table
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0383-ransom-note) |
 | [0496-next-greater-element-i](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0496-next-greater-element-i) |
+| [0567-permutation-in-string](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0567-permutation-in-string) |
 | [0997-find-the-town-judge](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0997-find-the-town-judge) |
 ## String
 |  |
@@ -91,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0383-ransom-note) |
 | [0443-string-compression](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0443-string-compression) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0557-reverse-words-in-a-string-iii) |
+| [0567-permutation-in-string](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0680-valid-palindrome-ii) |
 | [0844-backspace-string-compare](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0844-backspace-string-compare) |
@@ -128,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0345-reverse-vowels-of-a-string) |
 | [0443-string-compression](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0443-string-compression) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0557-reverse-words-in-a-string-iii) |
+| [0567-permutation-in-string](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0680-valid-palindrome-ii) |
 | [0832-flipping-an-image](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0832-flipping-an-image) |
