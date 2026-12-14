@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0383-ransom-note) |
 | [0496-next-greater-element-i](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0496-next-greater-element-i) |
 | [0567-permutation-in-string](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0567-permutation-in-string) |
+| [0791-custom-sort-string](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0791-custom-sort-string) |
 | [0997-find-the-town-judge](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0997-find-the-town-judge) |
 ## String
 |  |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0680-valid-palindrome-ii) |
+| [0791-custom-sort-string](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0791-custom-sort-string) |
 | [0844-backspace-string-compare](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0844-backspace-string-compare) |
 | [0899-orderly-queue](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0899-orderly-queue) |
 | [0917-reverse-only-letters](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0917-reverse-only-letters) |
@@ -152,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0242-valid-anagram) |
+| [0791-custom-sort-string](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0791-custom-sort-string) |
 | [0899-orderly-queue](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0899-orderly-queue) |
 | [0905-sort-array-by-parity](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0905-sort-array-by-parity) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/1385-find-the-distance-value-between-two-arrays) |
