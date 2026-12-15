@@ -11,20 +11,20 @@ public class Codec {
 
     // Encodes a tree to a single string.
     public String serialize(TreeNode root) {
-        String s="";
+        StringBuilder sb=new StringBuilder();
         Queue<TreeNode>q=new LinkedList<>();
         if(root==null)return "null";
         q.add(root);
         while(!q.isEmpty())
         {
              TreeNode cur=q.poll();
-             if(cur==null){s+="null"+",";continue;}
-              s+=""+cur.val+",";
+             if(cur==null){sb.append("null").append(",");continue;}
+              sb.append(cur.val).append(",");
               q.add(cur.left);
               q.add(cur.right);
          } 
         
-        return s;
+        return sb.toString();
     }
     
 
