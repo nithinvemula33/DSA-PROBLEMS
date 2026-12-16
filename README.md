@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0012-integer-to-roman) |
 | [0049-group-anagrams](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0049-group-anagrams) |
+| [0127-word-ladder](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0127-word-ladder) |
 | [0160-intersection-of-two-linked-lists](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0242-valid-anagram) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0038-count-and-say](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0038-count-and-say) |
 | [0049-group-anagrams](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0058-length-of-last-word) |
+| [0127-word-ladder](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0127-word-ladder) |
 | [0151-reverse-words-in-a-string](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0242-valid-anagram) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0297-serialize-and-deserialize-binary-tree) |
@@ -387,6 +389,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0111-minimum-depth-of-binary-tree](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+| [0127-word-ladder](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0127-word-ladder) |
 | [0199-binary-tree-right-side-view](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0200-number-of-islands) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0297-serialize-and-deserialize-binary-tree) |
@@ -509,4 +512,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0155-min-stack) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0449-serialize-and-deserialize-bst](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0449-serialize-and-deserialize-bst) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
