@@ -365,6 +365,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1020-number-of-enclaves](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/1020-number-of-enclaves) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1254-number-of-closed-islands](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/1254-number-of-closed-islands) |
+| [1971-find-if-path-exists-in-graph](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/1971-find-if-path-exists-in-graph) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/2331-evaluate-boolean-binary-tree) |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/2415-reverse-odd-levels-of-binary-tree) |
 ## Divide and Conquer
@@ -399,6 +400,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1254-number-of-closed-islands](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/1254-number-of-closed-islands) |
 | [1609-even-odd-tree](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/1609-even-odd-tree) |
+| [1971-find-if-path-exists-in-graph](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/1971-find-if-path-exists-in-graph) |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/2415-reverse-odd-levels-of-binary-tree) |
 ## Counting
 |  |
@@ -461,6 +463,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0547-number-of-provinces) |
 | [0997-find-the-town-judge](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0997-find-the-town-judge) |
 | [1791-find-center-of-star-graph](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/1791-find-center-of-star-graph) |
+| [1971-find-if-path-exists-in-graph](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/1971-find-if-path-exists-in-graph) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Union-Find
 |  |
@@ -470,6 +473,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0695-max-area-of-island) |
 | [1020-number-of-enclaves](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/1254-number-of-closed-islands) |
+| [1971-find-if-path-exists-in-graph](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/1971-find-if-path-exists-in-graph) |
 ## Queue
 |  |
 | ------- |
