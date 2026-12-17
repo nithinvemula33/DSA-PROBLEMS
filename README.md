@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0200-number-of-islands) |
 | [0239-sliding-window-maximum](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0283-move-zeroes) |
+| [0347-top-k-frequent-elements](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0347-top-k-frequent-elements) |
 | [0494-target-sum](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0496-next-greater-element-i) |
 | [0643-maximum-average-subarray-i](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0643-maximum-average-subarray-i) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0383-ransom-note) |
 | [0496-next-greater-element-i](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0496-next-greater-element-i) |
 | [0567-permutation-in-string](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0567-permutation-in-string) |
@@ -161,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0347-top-k-frequent-elements) |
 | [0791-custom-sort-string](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0791-custom-sort-string) |
 | [0899-orderly-queue](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0899-orderly-queue) |
 | [0905-sort-array-by-parity](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0905-sort-array-by-parity) |
@@ -381,6 +384,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0053-maximum-subarray) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0169-majority-element](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0169-majority-element) |
+| [0347-top-k-frequent-elements](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0347-top-k-frequent-elements) |
 | [0918-maximum-sum-circular-subarray](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0918-maximum-sum-circular-subarray) |
 ## Breadth-First Search
 |  |
@@ -413,6 +417,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0169-majority-element) |
+| [0347-top-k-frequent-elements](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0383-ransom-note) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
@@ -527,8 +532,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0239-sliding-window-maximum) |
+| [0347-top-k-frequent-elements](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0347-top-k-frequent-elements) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0239-sliding-window-maximum) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
