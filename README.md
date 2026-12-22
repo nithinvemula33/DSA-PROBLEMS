@@ -236,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0007-reverse-integer) |
 | [0012-integer-to-roman](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0012-integer-to-roman) |
+| [0062-unique-paths](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0066-plus-one) |
 | [0899-orderly-queue](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0899-orderly-queue) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/1823-find-the-winner-of-the-circular-game) |
@@ -265,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0053-maximum-subarray) |
+| [0062-unique-paths](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0062-unique-paths) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0198-house-robber) |
@@ -565,4 +567,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0207-course-schedule) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
