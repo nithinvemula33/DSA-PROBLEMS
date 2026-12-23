@@ -7,9 +7,9 @@ class Solution {
             {
                 c++;j++;
             }
-            else if(nums[j]==0&&z<k)
+            else if(nums[j]==0&&k>0)
             {
-                c++;j++;z++;
+                c++;j++;k--;
             }
             else
             {
