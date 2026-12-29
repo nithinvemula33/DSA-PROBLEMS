@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0746-min-cost-climbing-stairs](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0746-min-cost-climbing-stairs) |
 | [0832-flipping-an-image](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0832-flipping-an-image) |
 | [0860-lemonade-change](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0860-lemonade-change) |
+| [0904-fruit-into-baskets](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0904-fruit-into-baskets) |
 | [0905-sort-array-by-parity](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0905-sort-array-by-parity) |
 | [0918-maximum-sum-circular-subarray](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0918-maximum-sum-circular-subarray) |
 | [0946-validate-stack-sequences](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0946-validate-stack-sequences) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0239-sliding-window-maximum) |
 | [0567-permutation-in-string](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0567-permutation-in-string) |
 | [0643-maximum-average-subarray-i](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0643-maximum-average-subarray-i) |
+| [0904-fruit-into-baskets](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/1004-max-consecutive-ones-iii) |
 ## Hash Table
 |  |
@@ -90,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0496-next-greater-element-i) |
 | [0567-permutation-in-string](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0567-permutation-in-string) |
 | [0791-custom-sort-string](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0791-custom-sort-string) |
+| [0904-fruit-into-baskets](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0904-fruit-into-baskets) |
 | [0997-find-the-town-judge](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0997-find-the-town-judge) |
 ## String
 |  |
