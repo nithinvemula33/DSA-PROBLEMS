@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1823-find-the-winner-of-the-circular-game](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2073-time-needed-to-buy-tickets](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/2073-time-needed-to-buy-tickets) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/2161-partition-array-according-to-given-pivot) |
+| [2381-shifting-letters-ii](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/2381-shifting-letters-ii) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1392-longest-happy-prefix](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/1392-longest-happy-prefix) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2000-reverse-prefix-of-word](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/2000-reverse-prefix-of-word) |
+| [2381-shifting-letters-ii](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/2381-shifting-letters-ii) |
 | [3884-first-matching-character-from-both-ends](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
 |  |
@@ -537,6 +539,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1004-max-consecutive-ones-iii](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/1004-max-consecutive-ones-iii) |
 | [1109-corporate-flight-bookings](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/1109-corporate-flight-bookings) |
+| [2381-shifting-letters-ii](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/2381-shifting-letters-ii) |
 ## Lexicographically Minimal String Rotation
 |  |
 | ------- |
