@@ -140,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0278-first-bad-version](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0278-first-bad-version) |
 | [1004-max-consecutive-ones-iii](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/1004-max-consecutive-ones-iii) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -610,4 +611,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0583-delete-operation-for-two-strings](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0583-delete-operation-for-two-strings) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/nithinvemula33/DSA-PROBLEMS/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
